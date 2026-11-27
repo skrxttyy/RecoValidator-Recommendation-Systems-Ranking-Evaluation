@@ -1,0 +1,59 @@
+{
+  "dataset": "synthetic fixed-catalog interactions; train precedes test",
+  "k": 3,
+  "catalog": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+  ],
+  "train": {
+    "u1": [
+      "a",
+      "b"
+    ],
+    "u2": [
+      "a",
+      "c"
+    ],
+    "u3": [
+      "a",
+      "d"
+    ]
+  },
+  "test": {
+    "u1": [
+      "c",
+      "e"
+    ],
+    "u2": [
+      "b"
+    ],
+    "u3": [
+      "b",
+      "f"
+    ]
+  },
+  "rankings": {
+    "u1": [
+      "c",
+      "d",
+      "e",
+      "f"
+    ],
+    "u2": [
+      "b",
+      "d",
+      "e",
+      "f"
+    ],
+    "u3": [
+      "c",
+      "b",
+      "f",
+      "e"
+    ]
+  }
+}
